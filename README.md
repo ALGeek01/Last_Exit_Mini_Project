@@ -1,5 +1,7 @@
 # LAST EXIT
 
+**Repository:** [Last_Exit_Mini_Project](https://github.com/ALGeek01/Last_Exit_Mini_Project)
+
 **GitHub “About” line (copy-paste):** Browser-based Python/Flask text adventure: a scientist, a sealed room, limbo, code & AI, a dream—and a final leap. Inspired by *A Dark Room*.
 
 LAST EXIT is a small interactive fiction game for the browser. You play a computer scientist locked in a containment chamber, trying to save humanity—until the world stops behaving like reality. The story moves through denial, limbo, breaking out with programming and an emergent AI, a sunset that cannot be real, waking into a room with no exit, and an ending that turns on a leap of faith.
